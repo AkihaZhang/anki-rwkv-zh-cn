@@ -1,0 +1,61 @@
+qt-misc-campaign-title = Anki 研究计划
+qt-misc-campaign-heading = 帮助改进复习调度算法
+qt-misc-campaign-invitation = Anki-RWKV 数据捐赠活动使用共享的集合数据来训练开源调度模型。
+qt-misc-campaign-status = { $donors-formatted } 位捐赠者 · { $reviews-formatted } 条独立复习记录
+qt-misc-campaign-details = 活动详情与进度
+qt-misc-campaign-sharing = 你将共享的内容
+qt-misc-campaign-summary = 本次上传仅包含同时符合你所选牌组与笔记模板的卡片的复习历史和调度数据。绝不会包含卡片文本、卡片排版、标签、牌组与预设名称或媒体文件。
+qt-misc-campaign-sharing-empty = 未包含任何卡片或复习历史。
+qt-misc-campaign-deck-count = 已选牌组：{ $selected } / { $total }。
+qt-misc-campaign-notetype-count = 已选笔记模板：{ $selected } / { $total }。
+qt-misc-campaign-counting-reviews = 正在统计复习记录…
+qt-misc-campaign-reviews-included = 包含复习记录：{ $count }
+qt-misc-campaign-preferences = 共享偏好设置
+qt-misc-campaign-save = 保存偏好设置
+qt-misc-campaign-note-types = 笔记模板
+qt-misc-campaign-include-all = 全部包含
+qt-misc-campaign-exclude-all = 全部排除
+qt-misc-campaign-saved = 请分别勾选每个所属牌组和子牌组。只有当卡片的牌组和笔记模板都被勾选时，该卡片及其复习历史才会被包含。此配置文件后续的手动和自动上传都将使用你保存的选择。
+qt-misc-campaign-transfer = 上传方式说明
+qt-misc-campaign-consent = 系统会随集合同步一个随机 ID，以便活动方将你来自不同设备的捐赠归为同一组。文件通过 Dropbox 提交给活动方。对于超过 150 MB 的文件，Anki 会通过活动方的 Cloudflare 服务分片转发至 Dropbox。
+qt-misc-campaign-monthly-help = 自动上传会直接使用你保存的共享偏好设置，不再弹出确认。如果你选择手动上传且开启了提醒，Anki 会在一个月后你下次打开此配置文件时提醒你，届时你可以重新检查共享偏好设置并决定是否再次上传。
+qt-misc-campaign-public = 同时将我的复习历史发布到公开数据集
+qt-misc-campaign-public-help = 可选项。若不勾选此项，你上传的数据仅用于训练模型，绝不会对外共享。若勾选此项，活动方可能会在 MIT License 下将你上传的复习历史和调度结构发布到任何人均可下载和复用的公开数据集中。公开副本遵循活动的仅复习日志（revlog-only）规则：保留你的复习记录及每张卡片的调度数据，但不包含任何卡片或字段文本、标签、牌组/预设/笔记模板/字段或模板的名称以及媒体文件。对于持有你本人 Anki 统计信息（例如复习热力图截图）的人而言，复习时间历史仍可能识别出你的身份。已发布的版本是永久性的。你的选择仅对单次上传生效：取消勾选会使本次上传不进入公开数据集，但不会改变你此前已授权的上传。如需撤回之前已允许发布的上传，请在 Discord 私信 @SoundJona 并附上你的活动 ID：它们将在后续发布中被排除，但已被下载的副本无法收回。你必须年满 13 岁或已获得监护人同意。本活动由 @SoundJona 运营，联系方式见活动页面。
+qt-misc-campaign-id = 你的活动 ID：{ $id }
+qt-misc-campaign-id-help = 如需申请撤回或删除已上传的数据，请提供此 ID。联系方式见活动页面。
+qt-misc-campaign-id-copy = 复制
+qt-misc-campaign-upload = 上传我的集合
+qt-misc-campaign-monthly = 每月自动上传
+qt-misc-campaign-monthly-pref = 每月自动向 Anki-RWKV 活动上传，不再弹出确认
+qt-misc-campaign-uploading = 正在将集合上传至 Anki-RWKV 活动… { $percent }%
+qt-misc-campaign-preparing = 正在准备你的集合…
+qt-misc-campaign-upload-in-progress = 你的集合正在后台上传中。
+qt-misc-campaign-waiting-for-receipt = 已发送 100%，正在等待 Dropbox 确认接收…
+qt-misc-campaign-upload-failed = Dropbox 未能确认本次捐赠。你可以在一天后重新打开此配置文件时重试。
+qt-misc-campaign-large-monthly-consent = 此集合超过 150 MB。如需继续每月捐赠，请允许 Anki 通过活动方的 Cloudflare 服务将大型集合分片发送至 Dropbox。你可以在「工具 → Anki-RWKV 数据捐赠活动」中关闭每月自动上传。
+qt-misc-campaign-menu = Anki-RWKV 数据捐赠活动
+qt-misc-campaign-stop-monthly = 从自动上传切换为每月提醒
+qt-misc-campaign-unavailable = 当前无法连接活动服务。请检查网络连接后重试。
+qt-misc-campaign-later = 稍后
+qt-misc-campaign-stop = 不再提醒
+qt-misc-campaign-thanks = 感谢分享你的集合！你的复习历史将帮助我们为所有 Anki 学习者打造更好的调度模型。
+qt-misc-include-beta-releases = 包含测试版更新
+qt-misc-beta-update-available = <h1>发现新的测试版</h1>Anki { $version } 是测试版，可能存在缺陷。<br><br>
+qt-misc-stable-update-available = <h1>发现新的稳定版</h1>Anki { $version } 现已发布。<br><br>
+qt-misc-download-update = 下载
+qt-misc-skip-beta = 跳过此测试版
+qt-misc-update-later = 稍后
+qt-misc-portable-update-download = Anki 将下载并准备便携版更新，随后正常关闭并自动重启。你的「Anki Portable Data」文件夹将保持不变，且会保留上一版本用于回滚。
+qt-misc-preparing-portable-update = 正在准备便携版更新…
+qt-misc-portable-update-failed =
+    无法完成便携版更新。你的便携版数据文件夹已保持不变。
+    
+    { $details }
+qt-misc-rwkv-filtered-deck-preparation-failed = 无法准备 RWKV 记忆可保留性评分，因此未重建该筛选牌组。
+qt-misc-export-execution-log = 导出执行日志…
+qt-misc-post-logs-on-github-issues = 将日志提交至 GitHub Issue…
+qt-misc-review-public-log-attachment =
+    GitHub Issue 是公开的。Anki 已自动遮蔽可识别的密码、令牌、邮箱地址，以及主目录、Anki 和配置文件文件夹名称。卡片文本、牌组名称、文件名和插件输出未被遮蔽，因此请先检查或编辑完整执行日志，删除任何不想公开的内容。
+    点击「确定」后，请将 Anki 打开的文件夹中的 anki-execution.log 拖拽到 GitHub Issue 描述中。
+qt-misc-log-export-failed = 无法导出执行日志。{ $reason }
+qt-misc-choose-another-log-file = 请选择 Anki 日志文件以外的保存位置。

@@ -1,0 +1,9 @@
+card-stats-fsrs-computed-r = FSRS 计算的 R
+card-stats-rwkv-answer-time-recall-title = RWKV 限时回忆概率
+card-stats-rwkv-answer-time-recall-description = 下一次作答耗时小于所显示时间的概率。「重来/困难」档位的「困难」与「成功」包含困难、良好和简单；「良好」包含良好和简单。
+card-stats-rwkv-answer-time-recall-axis = 限时作答概率
+card-stats-rwkv-answer-time-seconds-axis = 作答时间上限（秒）
+card-stats-rwkv-answer-time-success = 成功
+card-stats-rwkv-answer-time-hard = 困难及以上
+card-stats-rwkv-answer-time-good = 良好及以上
+card-stats-rwkv-answer-time-easy = 简单
