@@ -231,12 +231,42 @@ _ROUTE_RULES: dict[str, tuple[dict[str, str], list[tuple[str, str]], bool]] = {
     ),
     "rwkv-dashboard": (
         {
-            "compact lowrank": "紧凑低秩",
-            "compact cards int4": "紧凑卡片 int4",
+            "compact lowrank": "高压缩存储（compact lowrank）",
+            "compact cards int4": "卡片压缩存储（compact cards int4）",
         },
         [
-            (r"^(.+?)\s*·\s*compact lowrank$", "$1 · 紧凑低秩"),
-            (r"^(.+?)\s*·\s*compact cards int4$", "$1 · 紧凑卡片 int4"),
+            (
+                r"^(大型|小型|微型)\s*·\s*compact lowrank$",
+                "$1模型 · 高压缩存储（compact lowrank）",
+            ),
+            (
+                r"^(.+?)\s*·\s*compact lowrank$",
+                "$1 · 高压缩存储（compact lowrank）",
+            ),
+            (
+                r"^(大型|小型|微型)\s*·\s*compact cards int4$",
+                "$1模型 · 卡片压缩存储（compact cards int4）",
+            ),
+            (
+                r"^(.+?)\s*·\s*compact cards int4$",
+                "$1 · 卡片压缩存储（compact cards int4）",
+            ),
+            (
+                r"^(大型|小型|微型)\s*·\s*int8$",
+                "$1模型 · 轻度压缩存储（int8）",
+            ),
+            (
+                r"^(.+?)\s*·\s*int8$",
+                "$1 · 轻度压缩存储（int8）",
+            ),
+            (
+                r"^(大型|小型|微型)\s*·\s*f32$",
+                "$1模型 · 全精度无压缩（f32）",
+            ),
+            (
+                r"^(.+?)\s*·\s*f32$",
+                "$1 · 全精度无压缩（f32）",
+            ),
         ],
         False,
     ),
