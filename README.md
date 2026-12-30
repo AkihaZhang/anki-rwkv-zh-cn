@@ -1,6 +1,6 @@
 # Anki-RWKV 简体中文汉化
 
-为 [JSchoreels/anki](https://github.com/JSchoreels/anki)（FSRS-7 / RWKV 分支）提供完整的简体中文（`zh-CN`）汉化插件与标准 Fluent (`.ftl`) 翻译文件，共覆盖 **604** 条上游缺失 FTL 词条（603 条来自 `release/rwkv-setup` + 1 条 `build.127` 兼容词条），并在 `v0.2.0` 中补充了分支硬编码英文字符串的路由隔离 DOM 汉化与 Qt/Python 提示汉化。
+为 [JSchoreels/anki](https://github.com/JSchoreels/anki)（FSRS-7 / RWKV 分支）提供完整的简体中文（`zh-CN`）汉化插件与标准 Fluent (`.ftl`) 翻译文件，共覆盖 **604** 条上游缺失 FTL 词条（603 条来自 `release/rwkv-setup` + 1 条 `build.127` 兼容词条），并包含分支硬编码英文字符串的路由隔离 DOM 汉化与 Qt/Python 提示汉化。
 
 ## 汉化范围
 
