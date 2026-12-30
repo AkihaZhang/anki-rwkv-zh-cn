@@ -23,7 +23,7 @@
 ## 安装方式（macOS / Windows / Linux 通用）
 
 1. 确保 Anki 的界面语言已设置为 **简体中文**（`zh_CN`）。
-2. 前往本仓库 [Releases](https://github.com/AkihaZhang/anki-rwkv-zh-cn/releases) 下载最新的 `anki_rwkv_zh_cn-v0.2.0.ankiaddon`。
+2. 前往本仓库 [Releases](https://github.com/AkihaZhang/anki-rwkv-zh-cn/releases) 下载最新的 `.ankiaddon` 安装包。
 3. 双击 `.ankiaddon` 文件，或在 Anki 中打开 **工具 → 插件 → 本地安装…** 选择该文件。
 4. 重启 Anki 即可生效。
 
