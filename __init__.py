@@ -60,7 +60,7 @@ def _ensure_index_maps() -> tuple[dict[tuple[int, int], str], dict[str, tuple[in
 
 def _is_zh_cn_lang(lang: str) -> bool:
     norm = lang.replace("_", "-").lower()
-    return norm in ("zh-cn", "zh-hans", "zh-hans-cn")
+    return norm in ("zh", "zh-cn", "zh-hans", "zh-hans-cn")
 
 
 def _inject_i18n_json(modules: list[str], raw_json: bytes) -> bytes:
@@ -212,9 +212,12 @@ def _refresh_menus() -> None:
 
 
 def _init() -> None:
+    from . import qt_i18n
+
     _load_ftls()
     _install_python_hook()
     _install_webview_hook()
+    qt_i18n.install_hooks(_is_zh_cn_lang)
     _refresh_menus()
     try:
         from aqt import gui_hooks
